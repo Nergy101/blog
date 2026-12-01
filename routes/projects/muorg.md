@@ -12,7 +12,7 @@ A cross-platform app for organizing MP3 and FLAC music libraries, available on d
 > *Pronounced "Mu-Ork" - think of a Musical Ork who organizes your music.*
 
 <div style="display:flex; align-items:center; gap:1.25rem; margin-top:1rem;">
-  <img src="/assets/muorg/icon.svg" alt="Muorg icon" width="56">
+  <img src="/assets/project-icons/muorg.svg" alt="Muorg icon" width="56">
   <div>
     <div><strong>Platforms:</strong> Desktop (macOS · Windows · Linux) · Android · Web · self-hosted server</div>
     <div><strong>Live Site:</strong> <a href="https://muorg.nergy.space">muorg.nergy.space</a></div>

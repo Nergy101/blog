@@ -9,6 +9,17 @@ tags: [🚀]
 
 I'm a passionate developer who loves exploring and working with a wide variety of technologies. Here's a comprehensive overview of the tech stack I work with, organized by how I use them.
 
+## 🤖 AI Tools I Use
+
+The AI tools and platforms I reach for daily:
+
+- <img src="/assets/techs/herdr.svg" alt="Herdr" class="tech-icon"> **Herdr** - Desktop workspace and companion mobile app for running and coordinating AI agents — spaces, tabs and terminals, with every agent on every machine in one inbox
+- <img src="/assets/techs/vibe.svg" alt="Vibe" class="tech-icon"> **Vibe / Mistral** - Mistral Vibe, the CLI coding agent — the agent I'm running in right now
+- <img src="/assets/techs/claude.svg" alt="Claude" class="tech-icon"> **Claude (Code)** - Anthropic's Claude Code CLI for building, refactoring and reviewing code
+- <img src="/assets/techs/azure.svg" alt="Azure OpenAI" class="tech-icon"> **Azure OpenAI resources** - GPT-class models, embeddings and deployments via Azure AI Foundry
+- <img src="/assets/techs/openui.svg" alt="OpenUI" class="tech-icon"> **OpenUI** - Open-source LLM-powered UI generator (wandb/openui) — describe an interface in plain language and get working UI code
+- <img src="/assets/techs/ag-ui.svg" alt="AG-UI" class="tech-icon bg-white"> **AG-UI** - The AG-UI Protocol by CopilotKit — a standardized event stream connecting AI agents to front-end apps for generative UI
+
 ## Professional Technologies
 
 These are the technologies I use extensively in my professional work and daily development:

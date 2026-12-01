@@ -18,6 +18,7 @@ For some of my other works, see:
 - <img src="/assets/project-icons/muorg.svg" alt="Muorg" class="tech-icon tech-icon-sm"> [Muorg - Cross-platform music library organizer](/projects/muorg)
 - <img src="/assets/project-icons/emo-kikkers.svg" alt="Emo Kikkers" class="tech-icon tech-icon-sm"> [Emo Kikkers - Frog-themed party games and creative tools](/projects/emo-kikkers) — [emokikkers.nl](https://emokikkers.nl)
 - <img src="/assets/project-icons/sessions.svg" alt="Sessions" class="tech-icon tech-icon-sm"> [Sessions - Collaborative session planning](/projects/sessions) — [sessions.nergy.space](https://sessions.nergy.space)
+- <img src="/assets/project-icons/mistral-playground.svg" alt="Mistral Playground" class="tech-icon tech-icon-sm"> [Mistral Playground - Meet Le Chonk, demos of Mistral's latest models](/projects/mistral-playground) — [mistral.nergy.space](https://mistral.nergy.space)
 
 ## What You'll Find Here
 
