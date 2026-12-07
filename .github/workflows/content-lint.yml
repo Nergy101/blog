@@ -22,7 +22,7 @@ jobs:
       - name: Verify static build
         run: deno task build
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.x"
       - name: Validate RSS/Atom feeds with the W3C Feed Validator
