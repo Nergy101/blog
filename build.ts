@@ -24,6 +24,10 @@ const umamiScript =
 const feedDiscoveryLinks =
   '<link rel="alternate" type="application/rss+xml" title="Nergy101 Blog RSS" href="/rss.xml">\n<link rel="alternate" type="application/atom+xml" title="Nergy101 Blog Atom" href="/feed.xml">';
 
+// Festive holiday layer (snow, nav lights, hide switch) from assets/xmas.*
+const xmasLink = '<link rel="stylesheet" href="/assets/xmas.css">';
+const xmasScript = '<script defer src="/assets/xmas.js"></script>';
+
 // Recursively find all HTML files in dist directory
 async function findHtmlFiles(dir: string): Promise<string[]> {
   const htmlFiles: string[] = [];
@@ -58,6 +62,16 @@ for (const htmlFile of htmlFiles) {
       "</head>",
       `${feedDiscoveryLinks}\n</head>`,
     );
+  }
+
+  // Insert the xmas theme stylesheet before the closing </head> tag
+  if (!updatedContent.includes("/assets/xmas.css")) {
+    updatedContent = updatedContent.replace("</head>", `${xmasLink}\n</head>`);
+  }
+
+  // Insert the xmas theme script before the closing </body> tag
+  if (!updatedContent.includes("/assets/xmas.js")) {
+    updatedContent = updatedContent.replace("</body>", `${xmasScript}\n</body>`);
   }
 
   await Deno.writeTextFile(htmlFile, updatedContent);
