@@ -18,8 +18,11 @@ RUN deno cache build.ts serve.ts && \
     deno run --allow-read --allow-write --allow-run build.ts
 
 # ---- Runtime stage ----
-FROM nginx:alpine
+FROM nginx:1.31-alpine
 WORKDIR /usr/share/nginx/html
+
+# Pull latest alpine security patches (base image tags lag the repos by days)
+RUN apk upgrade --no-cache
 
 # Remove default nginx static assets
 RUN rm -rf ./*
