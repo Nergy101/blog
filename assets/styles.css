@@ -2739,3 +2739,180 @@ img.tech-icon {
     grid-column: 1;
   }
 }
+
+/* ============================================ */
+/* AI Newsletter custom styles                  */
+/* ============================================ */
+
+/* Model tag pills */
+.model-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32em;
+  padding: 0.02em 0.55em 0.02em 0.4em;
+  margin: 0 0.05em;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg-secondary);
+  font-size: 0.9em;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.model-tag img {
+  height: 1em;
+  width: auto;
+  margin: 0;
+  box-shadow: none;
+  border-radius: 0;
+  vertical-align: -0.15em;
+}
+
+/* Labs table (companies by origin) */
+.labs-table {
+  width: 100%;
+  font-size: 0.9rem;
+  margin: var(--lg) 0 var(--sm) 0;
+}
+.labs-table th {
+  background: var(--bg-secondary);
+  font-weight: 600;
+  text-align: center;
+}
+.labs-table td {
+  vertical-align: top;
+  text-align: left;
+}
+.lab {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  padding: 0.15em 0;
+}
+.lab svg {
+  height: 1.2em;
+  width: auto;
+  flex: none;
+}
+.logo-slot {
+  height: 1.2em;
+  width: auto;
+  margin: 0;
+  box-shadow: none;
+  border-radius: 0;
+  vertical-align: middle;
+}
+
+/* Captions under tables */
+.labs-caption {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: var(--sm) 0 var(--lg) 0;
+  font-style: italic;
+}
+
+/* Benchmark reference table */
+.bench-table {
+  width: 100%;
+  font-size: 0.875rem;
+  margin: var(--lg) 0 var(--sm) 0;
+}
+.bench-src {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+
+/* Chart figures — wrap in card style matching blog theme */
+.content figure {
+  margin: var(--xl) 0;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--lg);
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+.content figure svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.content figure img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: none;
+  margin: 0 auto;
+  display: block;
+}
+.content figcaption {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-top: var(--md);
+  line-height: 1.6;
+}
+
+/* SVG charts inside figures */
+.crchart {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Playground screenshots grid */
+.nergy-shots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--md);
+}
+@media (max-width: 600px) {
+  .nergy-shots {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Yes/No/Partial indicators */
+.yes { color: #22c55e; font-weight: 700; }
+.no { color: #ef4444; font-weight: 700; }
+.partial { color: #f59e0b; font-weight: 700; }
+
+/* Azure callout box */
+.azure {
+  background: var(--bg-secondary);
+  border-left: 3px solid var(--primary);
+  padding: var(--md) var(--lg);
+  border-radius: var(--radius);
+  margin: var(--lg) 0;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+.azure b { color: var(--text); }
+.azure .tag {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: var(--xs);
+}
+
+/* Conclusion box */
+.conclusie {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: var(--radius-lg);
+  padding: var(--lg) var(--xl);
+  margin: var(--xl) 0;
+  box-shadow: var(--shadow);
+}
+.conclusie h2 {
+  border: none;
+  padding: 0;
+  margin: 0 0 var(--sm) 0;
+}
+.conclusie p {
+  color: var(--text-secondary);
+}
